@@ -1,6 +1,6 @@
 from app import create_app
 
 app = create_app()
-#prueba de PR
+# deploy approval check
 if __name__ == "__main__":
     app.run(debug=True)
